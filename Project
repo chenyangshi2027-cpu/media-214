@@ -1,0 +1,259 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Doechii x Black Girls Rock | Homecoming Tour</title>
+
+  <style>
+   {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5eeee;
+      color: #251010;
+    }
+
+    header {
+      background: #500c1b;
+      color: white;
+      text-align: center;
+      padding: 35px 20px;
+    }
+
+    header h1 {
+      font-family: Georgia, serif;
+      font-size: 30px;
+      margin-bottom: 10px;
+    }
+
+    header p {
+      letter-spacing: 3px;
+      font-size: 12px;
+    }
+
+    .container {
+      max-width: 650px;
+      margin: 40px auto;
+      padding: 20px;
+    }
+
+    .post {
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    }
+
+    .post-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 18px;
+    }
+
+    .profile {
+      width: 45px;
+      height: 45px;
+      border-radius: 50%;
+      background: #680d27;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+    }
+
+    .post-header strong {
+      font-size: 15px;
+    }
+
+    .post-header small {
+      color: #888;
+      display: block;
+      margin-top: 4px;
+    }
+
+    .poster {
+      width: 100%;
+      display: block;
+    }
+
+    .content {
+      padding: 22px;
+    }
+
+    .content h2 {
+      color: #650e27;
+      font-size: 23px;
+      margin-bottom: 15px;
+    }
+
+    .content p {
+      line-height: 1.7;
+      margin-bottom: 15px;
+      font-size: 15px;
+    }
+
+    .slogan {
+      text-align: center;
+      color: #a51d55;
+      font-family: Georgia, serif;
+      font-weight: bold;
+      font-size: 21px;
+      letter-spacing: 1px;
+      margin: 25px 0;
+    }
+
+    .details {
+      background: #f7eeee;
+      padding: 18px;
+      border-radius: 8px;
+      line-height: 2;
+      margin-bottom: 20px;
+    }
+
+    .release-link {
+      display: inline-block;
+      background: #650e27;
+      color: white;
+      text-decoration: none;
+      padding: 13px 22px;
+      border-radius: 5px;
+      margin: 10px 0;
+      font-weight: bold;
+    }
+
+    .release-link:hover {
+      background: #8d2443;
+    }
+
+    .hashtags {
+      color: #8a2547;
+      line-height: 1.8;
+      font-size: 14px;
+      margin-top: 18px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #350912;
+      color: white;
+      font-size: 12px;
+      line-height: 1.8;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 23px;
+      }
+
+      .container {
+        margin: 15px auto;
+        padding: 12px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Doechii x Black Girls Rock!</h1>
+    <p>INSPIRE. EMPOWER. CELEBRATE.</p>
+  </header>
+
+  <main class="container">
+
+    <div class="post">
+
+      <div class="post-header">
+        <div class="profile">HR</div>
+        <div>
+          <strong>@homecomingtour2027</strong>
+          <small>Official Campaign Updates</small>
+        </div>
+      </div>
+
+      <!-- Replace poster.jpg with your poster image -->
+      <img
+        src="poster.jpg"
+        alt="Doechii x Black Girls Rock Homecoming Tour Poster"
+        class="poster"
+      >
+
+      <div class="content">
+
+        <h2>❤️‍🔥 THE HOMECOMING TOUR IS COMING!</h2>
+
+        <p>
+          Doechii x Black Girls Rock! are bringing the
+          music, energy, and empowerment directly to
+          college campuses!
+        </p>
+
+        <p>
+          This Spring 2027, join us for Doechii's first
+          headlining college tour across eight U.S.
+          universities.
+        </p>
+
+        <div class="slogan">
+          INSPIRE. EMPOWER. CELEBRATE.
+        </div>
+
+        <div class="details">
+          📍 <strong>8 Universities</strong><br>
+          📅 <strong>Spring 2027</strong><br>
+          🎤 <strong>Doechii x Black Girls Rock!</strong>
+        </div>
+
+        <p>
+          More than music. A movement celebrating
+          Black women, creativity, representation,
+          and self-expression.
+        </p>
+
+        <p>
+          Stay tuned for tour dates and ticket information!
+        </p>
+
+        <p>
+          Follow
+          <strong>@Doechii</strong> and
+          <strong>@BlackGirlsRock</strong>
+          for updates.
+        </p>
+
+        <a
+          href="https://www.blackgirlsrock.com/homecoming-tour"
+          class="release-link"
+          target="_blank"
+        >
+          READ THE FULL PRESS RELEASE →
+        </a>
+
+        <div class="hashtags">
+          #Doechii #BlackGirlsRock #HomecomingTour
+          #InspireEmpowerCelebrate #CollegeTour
+        </div>
+
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    Doechii x Black Girls Rock!<br>
+    Homecoming Tour · Spring 2027<br>
+    INSPIRE. EMPOWER. CELEBRATE.
+  </footer>
+
+</body>
+</html>
